@@ -1,0 +1,31 @@
+{
+  HighlightColor = "#454f4f";
+  MenuTextExtendSpace = "-1";
+  FTitleColor = "#ffffff";
+  MenuTitleExtendSpace = "-1";
+  WorkspaceBack = (spixmap, script.jpg, gray20);
+  UTitleBack = (tpixmap, bar2.png, black);
+  NormalCursor = (builtin, left_ptr);
+  PTitleBack = (tpixmap, bar2.png, black);
+  MoveCursor = (bitmap, dot_move.xbm, dot_move_mask.xbm);
+  UTitleColor = gray60;
+  MenuDisabledColor = "#454f4f";
+  MenuStyle = flat;
+  MenuTextBack = (tpixmap, menu.png, "#424d4d");
+  ResizeCursor = (bitmap, dot_resize.xbm, dot_resize_mask.xbm);
+  PTitleColor = gray70;
+  IconBack = (spixmap, tile.png, white);
+  MenuTitleBack = (tpixmap, bar3.png, black);
+  FTitleBack = (tpixmap, bar3.png, black);
+  WindowTitleExtendSpace = "-1";
+  TitleJustify = right;
+  CClipTitleColor = gray90;
+  ResizebarBack = (tpixmap, bar3.png, black);
+  MenuTextColor = "#e5e5e5";
+  ClipTitleColor = gray90;
+  IconTitleBack = "#454f4f";
+  HighlightTextColor = gray90;
+  WaitCursor = (bitmap, dot_wait.xbm, dot_wait_mask.xbm);
+  IconTitleColor = gray90;
+  MenuTitleColor = white;
+}
